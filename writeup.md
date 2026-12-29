@@ -104,7 +104,7 @@ Get-WinEvent -FilterHashtable @{LogName='Microsoft-Windows-Sysmon/Operational'} 
 
 ---
 # Overview 
-![An image of both the Windows and Ubuntu Agents deployed](Images\Onboarded-Sytems.png)
+![An image of both the Windows and Ubuntu Agents deployed]([Images\Onboarded-Sytems.png](https://github.com/CurtisOkello/Home-Lab-SOC/blob/main/Images/Onboarded-Sytems.png))
 - I have succesfully created a SOC Lab 
 
 
